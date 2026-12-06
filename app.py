@@ -126,7 +126,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown(
-    '<div class="quote">لك تمرة هوية ♡</div>',
+    '<div class="quote">لكل تمرة هوية ♡</div>',
     unsafe_allow_html=True
 )
 
@@ -190,6 +190,6 @@ else:
 st.markdown("""
 <div class="small-note">
     FARIZ | مشروع تصنيف التمور بالذكاء الاصطناعي
-    <br>صُنع بكل عناية ♡
+    <br>صُنع بكل حب ♡
 </div>
 """, unsafe_allow_html=True)
